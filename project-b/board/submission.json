@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T08:21:29.103Z",
+  "groups": [
+    {
+      "id": "f29d9c21-142f-4daa-8386-61fb33ffa505",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "e6679ed2-ece4-453b-a6fb-2a117fbb5869",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Student Union President requests that only users with a valid \".edu\" email can register to prevent \"random people from the city\" from joining. This is ambiguous because it does not specify whether any \".edu\" domain globally is accepted or only the specific university's domain (e.g., \"@university.edu\"), nor how alumni or graduating seniors whose email access expires should be handled.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
