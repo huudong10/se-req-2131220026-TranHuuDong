@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T14:00:00.000Z",
+  "savedAt": "2026-11-28T15:00:00.000Z",
   "groups": [
     {
       "id": "d5f4e520-c6e9-4804-a1f0-fb21c5392500",
@@ -65,6 +65,36 @@
       "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "6fa84503-a1cd-44d2-8415-008cb26628c9",
+      "title": "NFR Epic 1: Security & Privacy: A student can only view their own schedule (role-b",
+      "description": "Security & Privacy: A student can only view their own schedule (role-based access control, enforced on the server). Every advisor prerequisite override is written to an immutable audit log (advisor ID, student ID, course, reason, timestamp). All student data is encrypted in transit (HTTPS) and at rest.",
+      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8161a5d8-246c-4959-b51a-a3ecd2cba9f6",
+      "title": "NFR Epic 2: Performance: Seat availability and prerequisite checks use live regist",
+      "description": "Performance: Seat availability and prerequisite checks use live registrar data and return within 2 seconds for 95% of requests. Roadmap pages load within 3 seconds, and the system supports at least 1,000 concurrent users during registration peaks.",
+      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "7a3fbb05-4699-4045-9c6b-dbaa08f49df3",
+      "title": "NFR Epic 3: Usability: Students can build a semester schedule by drag and drop wit",
+      "description": "Usability: Students can build a semester schedule by drag and drop without training, completing a first schedule in under 5 minutes. The interface is responsive on mobile and desktop and meets WCAG 2.1 AA. Warnings (prerequisite, 8:00 AM) use clear messages.",
+      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
