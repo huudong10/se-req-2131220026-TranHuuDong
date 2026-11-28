@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:31:13.666Z",
+  "savedAt": "2026-11-28T07:55:16.113Z",
   "groups": [
     {
       "id": "2af68f29-15a3-412c-8e66-a21a8dec47fb",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The requirement from the Focus Group stating \"The course catalog is ugly\" is subjective and lacks measurable design criteria. Furthermore, the requirement to \"warn me if I'm choosing a class that starts at 8:00 AM\" is incomplete because it does not specify whether this threshold applies to all days, if it is user-configurable (e.g., 8:30 AM or 9:00 AM), or what kind of warning mechanism (pop-up modal, highlight badge, or blocking alert) is expected.",
-    "ambiguity2": "",
+    "ambiguity2": "The Head of Advising states that the system needs to \"stop them from even asking\" about prerequisites and allow \"manual overrides if a student has special permission.\" This is ambiguous because it does not define how \"special permission\" is verified (e.g., uploaded approval form, advisor PIN, or dean sign-off) or what happens to a student's roadmap if a prerequisite course is later failed or dropped.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
