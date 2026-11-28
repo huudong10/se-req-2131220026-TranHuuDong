@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:00:00.000Z",
+  "groups": [
+    {
+      "id": "d5f4e520-c6e9-4804-a1f0-fb21c5392500",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "b2b0fbee-6937-427d-bcab-baf7ef280564",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Requirement: \"The system needs to stop them from even asking\" (Head of Advising).\nWhy it is vague: (1) It does not say HOW questions are prevented - automatic prerequisite validation, an FAQ page, or a chatbot? (2) There is no measurable target (e.g. reduce prerequisite-related emails by 80%). (3) \"Them\" and \"asking\" are not bounded - which students, which question types (prerequisites only, or also seat availability and special permission?). (4) It cannot be tested, because there is no definition of when the requirement is met.",
+    "ambiguity2": "Requirement: \"The system needs to link to the live database\" (Registrar).\nWhy it is vague: (1) \"Live\" has no metric - real-time, or refreshed every 5 minutes? (2) \"The database\" is not identified - student records, course catalog, seat counts or all of them? (3) Access mode is unclear - read-only or read/write? (4) Failure behaviour is not defined - what should students see if the database is down or slow? (5) No performance limit is given (maximum response time). Developers cannot design or test the integration without these details.",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
