@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T12:00:00.000Z",
+  "savedAt": "2026-11-28T13:00:00.000Z",
   "groups": [
     {
       "id": "d5f4e520-c6e9-4804-a1f0-fb21c5392500",
@@ -42,6 +42,16 @@
       "id": "c06d2beb-aaca-42e9-b690-0837d5edffa4",
       "title": "US003: Early class (8:00 AM) warning",
       "description": "As a Student, I want a warning when I add a class starting at or before 8:00 AM, so that I can reconsider a time I might oversleep.\nAcceptance Criteria:\n[ ] Warning appears for start time at or before 8:00 AM\n[ ] No warning for classes starting after 8:00 AM\n[ ] I can dismiss the warning and keep the class",
+      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3baae0e3-8ac0-4dad-8745-5ce90bdcaaa4",
+      "title": "US004: Advisor prerequisite override with audit log",
+      "description": "As an Administrator (Academic Advisor), I want to override a prerequisite for a student with special permission, so that exceptions are handled without blocking the student.\nAcceptance Criteria:\n[ ] Only Advisor role sees the override option\n[ ] A written reason is required\n[ ] After override the student can add the course\n[ ] Log records advisor, student, course, reason, time\n[ ] Students cannot view the log",
       "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
       "status": "todo",
       "type": "User Story",
