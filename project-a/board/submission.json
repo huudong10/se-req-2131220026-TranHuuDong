@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:57:18.848Z",
+  "savedAt": "2026-11-28T07:59:32.303Z",
   "groups": [
     {
       "id": "2af68f29-15a3-412c-8e66-a21a8dec47fb",
@@ -22,8 +22,8 @@
     "ambiguity1": "The requirement from the Focus Group stating \"The course catalog is ugly\" is subjective and lacks measurable design criteria. Furthermore, the requirement to \"warn me if I'm choosing a class that starts at 8:00 AM\" is incomplete because it does not specify whether this threshold applies to all days, if it is user-configurable (e.g., 8:30 AM or 9:00 AM), or what kind of warning mechanism (pop-up modal, highlight badge, or blocking alert) is expected.",
     "ambiguity2": "The Head of Advising states that the system needs to \"stop them from even asking\" about prerequisites and allow \"manual overrides if a student has special permission.\" This is ambiguous because it does not define how \"special permission\" is verified (e.g., uploaded approval form, advisor PIN, or dean sign-off) or what happens to a student's roadmap if a prerequisite course is later failed or dropped.",
     "conflictSolution": "Conflict: The Registrar requires live database validation that prevents adding full classes to a roadmap, whereas the Head of Advising wants students to plan 4 years ahead when future seat availability does not yet exist.\nSolution: Separate planning into two modes. Enforce strict live seat-capacity checks only for the \"Current/Upcoming Registration Term,\" while allowing unrestricted prerequisite-valid course placement in \"Future Tentative Terms\" (Years 2-4) flagged as \"Unscheduled/Tentative.\"",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Role-Based Access Control (RBAC) must strictly isolate student records so students can only view/edit their own roadmaps, with 100% unauthorized cross-student access blocked.",
+    "nfr2": "All manual prerequisite overrides performed by advisors must be immutably logged with timestamp, advisor ID, student ID, and reason within 1 second of execution.",
+    "nfr3": "Drag-and-drop calendar scheduling interactions and prerequisite validation checks must respond within 500ms without requiring full page reloads."
   }
 }
