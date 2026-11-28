@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:33:59.158Z",
+  "savedAt": "2026-11-28T08:36:53.238Z",
   "groups": [
     {
       "id": "3f30f193-d0ec-4bf3-be23-9bd0d37f6ba3",
@@ -17,7 +17,88 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "570ba64f-88dc-4168-a19a-ef15df4d971b",
+      "title": "US001: Mobile Pre-Order for Cafeteria Pickup",
+      "description": "As a Student, I want to order and pay for cafeteria food from my phone, so that I can skip the 20-minute lunch line.\nAcceptance Criteria:\n- [ ] Pass/Fail: Student can add available menu items to cart, submit order, and receive an order pickup number.\n- [ ] Pass/Fail: Submitted order appears on the kitchen display screen within 3 seconds.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "87377be4-f533-405c-a3ac-46e95bbe107a",
+      "title": "US002: Strict Allergen Exclusion Menu Filter",
+      "description": "As a Student with food allergies, I want to hide all items containing selected allergens, so that I can browse safely without anxiety.\nAcceptance Criteria:\n- [ ] Pass/Fail: Enabling \"No Peanuts\" completely hides peanut-containing items from all menu categories.\n- [ ] Pass/Fail: Disabled filter restores all items immediately.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "6869aab2-ca68-4cfc-90e3-89b02d5eead7",
+      "title": "US003: Off-Peak Promotional Push Notifications",
+      "description": "As a Student, I want to opt into daily special discount alerts during off-peak hours, so that I can save money without waiting in rush lines.\nAcceptance Criteria:\n- [ ] Pass/Fail: Opted-in students receive discount alerts at 10:30 AM or 1:30 PM, never during the 11:30 AM peak.\n- [ ] Pass/Fail: Opted-out students receive zero promotional notifications.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "eef92cf1-ebbb-44bf-9a42-84dfc4c9df0c",
+      "title": "US004: Instant Sold-Out Menu Item Toggle",
+      "description": "As a Cafeteria Chef, I want to mark an item as Sold Out with one tap, so that students stop ordering out-of-stock food.\nAcceptance Criteria:\n- [ ] Pass/Fail: Tapping \"Sold Out\" on the kitchen screen disables ordering for that item on student apps within 3 seconds.\n- [ ] Pass/Fail: Items already in a student's unsubmitted cart show an out-of-stock alert before checkout.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "125f9747-4466-45a0-bb71-0260137e2801",
+      "title": "US005: Offline-Resilient Kitchen Order Queue",
+      "description": "As a Kitchen Staff member, I want the order display to keep working offline during Wi-Fi drops, so that food prep never stops.\nAcceptance Criteria:\n- [ ] Pass/Fail: Disconnecting Wi-Fi for 10 minutes does not crash the screen or hide active queued orders.\n- [ ] Pass/Fail: Completed order statuses sync automatically to the server once Wi-Fi reconnects.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "bbebd50c-c0d2-4d5b-a01a-66f9edf34dad",
+      "title": "NFR Epic 1: The Kitchen Display System (KDS) must cache active orders locally and ",
+      "description": "The Kitchen Display System (KDS) must cache active orders locally and operate uninterrupted for at least 10 minutes during Wi-Fi outages, auto-syncing within 5 seconds of reconnection.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "32528db1-deb1-405c-926c-f25803bae9bd",
+      "title": "NFR Epic 2: Menu stock updates (\"Sold Out\" toggles) must propagate from the kitche",
+      "description": "Menu stock updates (\"Sold Out\" toggles) must propagate from the kitchen terminal to all active student mobile clients in under 3 seconds.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "79e917f1-0f68-4d6c-b61e-ea239833eb92",
+      "title": "NFR Epic 3: Allergen exclusion filters must hide 100% of matching allergen items f",
+      "description": "Allergen exclusion filters must hide 100% of matching allergen items from search and menu views with zero false negatives.",
+      "groupId": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Cafeteria Manager wants students to order food \"while they are walking from class\" and have orders appear on a kitchen screen. This is ambiguous because it lacks pickup timing logic (e.g., whether orders are prepared immediately upon submission or scheduled for a specific pickup window) and does not specify what happens if a student fails to pick up or pay for a mobile order.",
     "ambiguity2": "The Student with a Nut Allergy states: \"If I check 'No Peanuts', I don't even want to see the peanut butter cookie on the screen\". This requirement is ambiguous regarding cross-contamination boundaries—specifically whether the filter should hide only items containing peanuts as a direct ingredient, or also exclude items prepared in a shared facility with trace nut exposure.",
