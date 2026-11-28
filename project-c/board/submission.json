@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:33:15.773Z",
+  "savedAt": "2026-11-28T08:33:59.158Z",
   "groups": [
     {
       "id": "3f30f193-d0ec-4bf3-be23-9bd0d37f6ba3",
@@ -22,8 +22,8 @@
     "ambiguity1": "The Cafeteria Manager wants students to order food \"while they are walking from class\" and have orders appear on a kitchen screen. This is ambiguous because it lacks pickup timing logic (e.g., whether orders are prepared immediately upon submission or scheduled for a specific pickup window) and does not specify what happens if a student fails to pick up or pay for a mobile order.",
     "ambiguity2": "The Student with a Nut Allergy states: \"If I check 'No Peanuts', I don't even want to see the peanut butter cookie on the screen\". This requirement is ambiguous regarding cross-contamination boundaries—specifically whether the filter should hide only items containing peanuts as a direct ingredient, or also exclude items prepared in a shared facility with trace nut exposure.",
     "conflictSolution": "Conflict: Marketing wants to blast push notifications at 11:30 AM for daily discounts, which directly worsens the Cafeteria Manager's core problem of chaotic 20-minute lunch rush queues.\nSolution: Restrict Marketing discount push notifications to off-peak dining hours (e.g., 10:30 AM for early lunch or after 1:30 PM for late lunch) instead of the 11:30 AM rush peak, and require opt-in notification preferences.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "The Kitchen Display System (KDS) must cache active orders locally and operate uninterrupted for at least 10 minutes during Wi-Fi outages, auto-syncing within 5 seconds of reconnection.",
+    "nfr2": "Menu stock updates (\"Sold Out\" toggles) must propagate from the kitchen terminal to all active student mobile clients in under 3 seconds.",
+    "nfr3": "Allergen exclusion filters must hide 100% of matching allergen items from search and menu views with zero false negatives."
   }
 }
