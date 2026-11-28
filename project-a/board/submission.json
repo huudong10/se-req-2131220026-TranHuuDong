@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:00:00.000Z",
+  "savedAt": "2026-11-28T09:00:00.000Z",
   "groups": [
     {
       "id": "d5f4e520-c6e9-4804-a1f0-fb21c5392500",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement: \"The system needs to stop them from even asking\" (Head of Advising).\nWhy it is vague: (1) It does not say HOW questions are prevented - automatic prerequisite validation, an FAQ page, or a chatbot? (2) There is no measurable target (e.g. reduce prerequisite-related emails by 80%). (3) \"Them\" and \"asking\" are not bounded - which students, which question types (prerequisites only, or also seat availability and special permission?). (4) It cannot be tested, because there is no definition of when the requirement is met.",
     "ambiguity2": "Requirement: \"The system needs to link to the live database\" (Registrar).\nWhy it is vague: (1) \"Live\" has no metric - real-time, or refreshed every 5 minutes? (2) \"The database\" is not identified - student records, course catalog, seat counts or all of them? (3) Access mode is unclear - read-only or read/write? (4) Failure behaviour is not defined - what should students see if the database is down or slow? (5) No performance limit is given (maximum response time). Developers cannot design or test the integration without these details.",
     "conflictSolution": "Conflict: The Registrar says a full class must NOT be addable to a roadmap, but the Head of Advising wants students to plan 4 years ahead even though seat availability for future terms is unknown.\nProposed solution: Separate planning from registration. (1) Seat checks apply ONLY to the term currently open for registration; full courses there cannot be added (Registrar need met). (2) For future terms, courses can be added to the roadmap and show the label \"Availability not yet known\" (Advising need met). (3) When registration opens for a planned term, the system re-checks live seat data and notifies the student about full courses with alternative sections. (4) A waitlist option is offered for full courses.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security & Privacy: A student can only view their own schedule (role-based access control, enforced on the server). Every advisor prerequisite override is written to an immutable audit log (advisor ID, student ID, course, reason, timestamp). All student data is encrypted in transit (HTTPS) and at rest.",
+    "nfr2": "Performance: Seat availability and prerequisite checks use live registrar data and return within 2 seconds for 95% of requests. Roadmap pages load within 3 seconds, and the system supports at least 1,000 concurrent users during registration peaks.",
+    "nfr3": "Usability: Students can build a semester schedule by drag and drop without training, completing a first schedule in under 5 minutes. The interface is responsive on mobile and desktop and meets WCAG 2.1 AA. Warnings (prerequisite, 8:00 AM) use clear messages."
   }
 }
