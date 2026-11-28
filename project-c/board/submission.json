@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T08:32:11.758Z",
+  "groups": [
+    {
+      "id": "3f30f193-d0ec-4bf3-be23-9bd0d37f6ba3",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "f205cfe3-86ba-4e1d-941a-9c180bd5d1d6",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "ada85129-cb2c-4a2c-9d7f-fb550be167d2",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Cafeteria Manager wants students to order food \"while they are walking from class\" and have orders appear on a kitchen screen. This is ambiguous because it lacks pickup timing logic (e.g., whether orders are prepared immediately upon submission or scheduled for a specific pickup window) and does not specify what happens if a student fails to pick up or pay for a mobile order.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
