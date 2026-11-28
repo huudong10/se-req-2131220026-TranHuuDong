@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:23:00.478Z",
+  "savedAt": "2026-11-28T08:23:43.550Z",
   "groups": [
     {
       "id": "f29d9c21-142f-4daa-8386-61fb33ffa505",
@@ -22,8 +22,8 @@
     "ambiguity1": "The Student Union President requests that only users with a valid \".edu\" email can register to prevent \"random people from the city\" from joining. This is ambiguous because it does not specify whether any \".edu\" domain globally is accepted or only the specific university's domain (e.g., \"@university.edu\"), nor how alumni or graduating seniors whose email access expires should be handled.",
     "ambiguity2": "Campus Police want the app to \"suggest Safe Exchange Zones\" and \"force users to select a safe zone before they can chat\". This is unclear because it does not define whether the safe zone selection can be changed mid-chat, how many predefined zones exist, or how the system handles digital/non-physical handoffs or oversized furniture items that cannot fit inside a library lobby.",
     "conflictSolution": "Conflict: The Student Union wants to collect a 2% transaction fee to fund club activities, whereas the University Legal Team strictly prohibits the app from handling or processing any money.\nSolution: Keep peer-to-peer item payments 100% off-platform (cash/Venmo) to satisfy Legal compliance. Replace the 2% per-sale cut with optional flat-rate \"Featured Listing Boosts\" paid via an approved third-party campus club donation portal, or sponsor-funded club grants.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Account registration must enforce strict university .edu email verification via OTP/confirmation link before granting read/write marketplace access.",
+    "nfr2": "The platform must store zero payment card, bank, or Venmo credentials (PCI-DSS non-applicability) and mask user personal phone/dorm numbers.",
+    "nfr3": "Mobile camera ISBN barcode scanning must recognize standard 10/13-digit book barcodes and auto-populate metadata within 2 seconds."
   }
 }
