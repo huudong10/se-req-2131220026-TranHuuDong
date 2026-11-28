@@ -1,110 +1,29 @@
 {
-  "savedAt": "2026-11-28T15:00:00.000Z",
+  "savedAt": "2026-11-28T07:31:13.666Z",
   "groups": [
     {
-      "id": "d5f4e520-c6e9-4804-a1f0-fb21c5392500",
+      "id": "2af68f29-15a3-412c-8e66-a21a8dec47fb",
       "name": "Blockers",
       "color": "#2563eb"
     },
     {
-      "id": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
+      "id": "aac6745c-69bd-4b8f-9c35-9669f6c8fefc",
       "name": "Standard Work",
       "color": "#059669"
     },
     {
-      "id": "b2b0fbee-6937-427d-bcab-baf7ef280564",
+      "id": "bf70174e-17e8-4c95-9d36-005032d435d1",
       "name": "Minors",
       "color": "#d97706"
     }
   ],
-  "tickets": [
-    {
-      "id": "3d36734c-dc5a-4a20-b05f-fc1ef312de20",
-      "title": "US001: Drag-and-drop course calendar",
-      "description": "As a Student, I want to drag and drop courses into a weekly calendar, so that I can see whether my schedule fits without time conflicts.\nAcceptance Criteria:\n[ ] Dropped course appears in the correct day/time slot\n[ ] Overlapping courses are highlighted within 1 second\n[ ] Removing a course frees its slot\n[ ] Calendar loads in under 3 seconds",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "8d5ee47a-213a-4d2a-a160-c2eb927cdb2d",
-      "title": "US002: Prerequisite check for courses",
-      "description": "As a Student, I want the system to block courses whose prerequisites I have not completed, so that I avoid wrong courses and graduate on time.\nAcceptance Criteria:\n[ ] Course with unmet prerequisite cannot be added to my roadmap\n[ ] Message names the missing prerequisite\n[ ] Course with all prerequisites completed can be added\n[ ] Check uses my transcript data",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "c06d2beb-aaca-42e9-b690-0837d5edffa4",
-      "title": "US003: Early class (8:00 AM) warning",
-      "description": "As a Student, I want a warning when I add a class starting at or before 8:00 AM, so that I can reconsider a time I might oversleep.\nAcceptance Criteria:\n[ ] Warning appears for start time at or before 8:00 AM\n[ ] No warning for classes starting after 8:00 AM\n[ ] I can dismiss the warning and keep the class",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "3baae0e3-8ac0-4dad-8745-5ce90bdcaaa4",
-      "title": "US004: Advisor prerequisite override with audit log",
-      "description": "As an Administrator (Academic Advisor), I want to override a prerequisite for a student with special permission, so that exceptions are handled without blocking the student.\nAcceptance Criteria:\n[ ] Only Advisor role sees the override option\n[ ] A written reason is required\n[ ] After override the student can add the course\n[ ] Log records advisor, student, course, reason, time\n[ ] Students cannot view the log",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "a8d620d2-4070-4eb1-8770-2338ec7f6f1a",
-      "title": "US005: Plan 4 years ahead",
-      "description": "As a Student, I want to plan courses up to 4 years ahead while seat limits apply only to the open term, so that I can plan long-term without being blocked by unknown capacity.\nAcceptance Criteria:\n[ ] Courses can be added to any of 8 future semesters\n[ ] Future-term courses show \"Availability not yet known\"\n[ ] Full course in the open term cannot be added\n[ ] Seat data matches the live registrar database",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "6fa84503-a1cd-44d2-8415-008cb26628c9",
-      "title": "NFR Epic 1: Security & Privacy: A student can only view their own schedule (role-b",
-      "description": "Security & Privacy: A student can only view their own schedule (role-based access control, enforced on the server). Every advisor prerequisite override is written to an immutable audit log (advisor ID, student ID, course, reason, timestamp). All student data is encrypted in transit (HTTPS) and at rest.",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "8161a5d8-246c-4959-b51a-a3ecd2cba9f6",
-      "title": "NFR Epic 2: Performance: Seat availability and prerequisite checks use live regist",
-      "description": "Performance: Seat availability and prerequisite checks use live registrar data and return within 2 seconds for 95% of requests. Roadmap pages load within 3 seconds, and the system supports at least 1,000 concurrent users during registration peaks.",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "7a3fbb05-4699-4045-9c6b-dbaa08f49df3",
-      "title": "NFR Epic 3: Usability: Students can build a semester schedule by drag and drop wit",
-      "description": "Usability: Students can build a semester schedule by drag and drop without training, completing a first schedule in under 5 minutes. The interface is responsive on mobile and desktop and meets WCAG 2.1 AA. Warnings (prerequisite, 8:00 AM) use clear messages.",
-      "groupId": "f3700f37-3b78-4f26-94a0-0225028c3d4f",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    }
-  ],
+  "tickets": [],
   "analysis": {
-    "ambiguity1": "Requirement: \"The system needs to stop them from even asking\" (Head of Advising).\nWhy it is vague: (1) It does not say HOW questions are prevented - automatic prerequisite validation, an FAQ page, or a chatbot? (2) There is no measurable target (e.g. reduce prerequisite-related emails by 80%). (3) \"Them\" and \"asking\" are not bounded - which students, which question types (prerequisites only, or also seat availability and special permission?). (4) It cannot be tested, because there is no definition of when the requirement is met.",
-    "ambiguity2": "Requirement: \"The system needs to link to the live database\" (Registrar).\nWhy it is vague: (1) \"Live\" has no metric - real-time, or refreshed every 5 minutes? (2) \"The database\" is not identified - student records, course catalog, seat counts or all of them? (3) Access mode is unclear - read-only or read/write? (4) Failure behaviour is not defined - what should students see if the database is down or slow? (5) No performance limit is given (maximum response time). Developers cannot design or test the integration without these details.",
-    "conflictSolution": "Conflict: The Registrar says a full class must NOT be addable to a roadmap, but the Head of Advising wants students to plan 4 years ahead even though seat availability for future terms is unknown.\nProposed solution: Separate planning from registration. (1) Seat checks apply ONLY to the term currently open for registration; full courses there cannot be added (Registrar need met). (2) For future terms, courses can be added to the roadmap and show the label \"Availability not yet known\" (Advising need met). (3) When registration opens for a planned term, the system re-checks live seat data and notifies the student about full courses with alternative sections. (4) A waitlist option is offered for full courses.",
-    "nfr1": "Security & Privacy: A student can only view their own schedule (role-based access control, enforced on the server). Every advisor prerequisite override is written to an immutable audit log (advisor ID, student ID, course, reason, timestamp). All student data is encrypted in transit (HTTPS) and at rest.",
-    "nfr2": "Performance: Seat availability and prerequisite checks use live registrar data and return within 2 seconds for 95% of requests. Roadmap pages load within 3 seconds, and the system supports at least 1,000 concurrent users during registration peaks.",
-    "nfr3": "Usability: Students can build a semester schedule by drag and drop without training, completing a first schedule in under 5 minutes. The interface is responsive on mobile and desktop and meets WCAG 2.1 AA. Warnings (prerequisite, 8:00 AM) use clear messages."
+    "ambiguity1": "The requirement from the Focus Group stating \"The course catalog is ugly\" is subjective and lacks measurable design criteria. Furthermore, the requirement to \"warn me if I'm choosing a class that starts at 8:00 AM\" is incomplete because it does not specify whether this threshold applies to all days, if it is user-configurable (e.g., 8:30 AM or 9:00 AM), or what kind of warning mechanism (pop-up modal, highlight badge, or blocking alert) is expected.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
   }
 }
