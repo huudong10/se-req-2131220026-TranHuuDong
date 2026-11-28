@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:23:43.550Z",
+  "savedAt": "2026-11-28T08:28:27.750Z",
   "groups": [
     {
       "id": "f29d9c21-142f-4daa-8386-61fb33ffa505",
@@ -17,7 +17,88 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "2f7411a4-be17-4259-9674-040d86251f8d",
+      "title": "US001: University Email Account Verification",
+      "description": "As a Student, I want to register using my official university .edu email, so that I can trade safely with campus peers.\nAcceptance Criteria:\n- [ ] Pass/Fail: Registration with a non-university email (e.g., @gmail.com) is rejected with an error message.\n- [ ] Pass/Fail: Clicking the verification link sent to a valid university .edu email activates the account.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8e21d556-2ea9-4654-bb6b-ec71ead87a9a",
+      "title": "US002: ISBN Barcode Scanning for Textbooks",
+      "description": "As a Student, I want to scan a textbook barcode with my phone camera, so that I can list items without manual typing.\nAcceptance Criteria:\n- [ ] Pass/Fail: Scanning a valid ISBN barcode auto-fills the book title, author, and edition fields.\n- [ ] Pass/Fail: Unrecognized barcodes prompt a clear fallback option for manual text entry.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "9036c0c8-94c9-487c-87c2-fbe1f4cdb1fe",
+      "title": "US003: Fixed-Price and Auction Listing Modes",
+      "description": "As a Student, I want to list items as either fixed-price or timed auction, so that I can maximize my selling options.\nAcceptance Criteria:\n- [ ] Pass/Fail: Seller can choose \"Fixed Price\" or \"Auction\" with a starting bid and end time.\n- [ ] Pass/Fail: Highest bidder is notified automatically when the auction timer expires.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ac6af93b-6760-40e6-b84c-275a093c399a",
+      "title": "US004: Mandatory Safe Exchange Zone Selection",
+      "description": "As a Student, I want to select a campus Safe Exchange Zone before chatting, so that physical meetups are secure.\nAcceptance Criteria:\n- [ ] Pass/Fail: Chat input box remains disabled until buyer/seller selects an approved campus safe zone.\n- [ ] Pass/Fail: Selected safe zone pin appears at the top of the conversation thread.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "18907d33-3758-4872-936d-3252ac5fe845",
+      "title": "US005: Manage Approved Safe Exchange Zones",
+      "description": "As a Campus Police Staff member, I want to add or update Safe Exchange Zones, so that students only meet in monitored areas.\nAcceptance Criteria:\n- [ ] Pass/Fail: Staff can create, edit, or deactivate safe zone locations with GPS coordinates and hours.\n- [ ] Pass/Fail: Deactivated zones immediately disappear from student meetup selection menus.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0938ae2b-f1cf-4200-8851-ed04d4a07bca",
+      "title": "NFR Epic 1: Account registration must enforce strict university .edu email verific",
+      "description": "Account registration must enforce strict university .edu email verification via OTP/confirmation link before granting read/write marketplace access.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4706a218-7163-41fb-9a9e-c0eac988adfc",
+      "title": "NFR Epic 2: The platform must store zero payment card, bank, or Venmo credentials ",
+      "description": "The platform must store zero payment card, bank, or Venmo credentials (PCI-DSS non-applicability) and mask user personal phone/dorm numbers.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4c7eec7f-98cf-40bc-9b71-21c419434cb1",
+      "title": "NFR Epic 3: Mobile camera ISBN barcode scanning must recognize standard 10/13-digi",
+      "description": "Mobile camera ISBN barcode scanning must recognize standard 10/13-digit book barcodes and auto-populate metadata within 2 seconds.",
+      "groupId": "c7c67164-6b5f-4e99-89ee-62ca93ba6911",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Student Union President requests that only users with a valid \".edu\" email can register to prevent \"random people from the city\" from joining. This is ambiguous because it does not specify whether any \".edu\" domain globally is accepted or only the specific university's domain (e.g., \"@university.edu\"), nor how alumni or graduating seniors whose email access expires should be handled.",
     "ambiguity2": "Campus Police want the app to \"suggest Safe Exchange Zones\" and \"force users to select a safe zone before they can chat\". This is unclear because it does not define whether the safe zone selection can be changed mid-chat, how many predefined zones exist, or how the system handles digital/non-physical handoffs or oversized furniture items that cannot fit inside a library lobby.",
